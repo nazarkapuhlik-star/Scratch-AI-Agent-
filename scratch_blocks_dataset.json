@@ -1,0 +1,768 @@
+{
+  "name": "Vibe Coder Scratch 3 Block Dataset",
+  "version": "1.0.0",
+  "source_note": "Стартовый курируемый справочник распространённых opcode Scratch 3.0. Примеры схем ориентировочные; окончательная проверка выполняется Scratch VM.",
+  "blocks": {
+    "event_whenflagclicked": {
+      "description": "Старт по зелёному флагу",
+      "inputs": {},
+      "fields": {},
+      "example": {
+        "opcode": "event_whenflagclicked",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "event_whenkeypressed": {
+      "description": "Нажатие клавиши",
+      "inputs": {},
+      "fields": {
+        "KEY_OPTION": "space"
+      },
+      "example": {
+        "opcode": "event_whenkeypressed",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "event_whenthisspriteclicked": {
+      "description": "Клик по спрайту",
+      "inputs": {},
+      "fields": {},
+      "example": {
+        "opcode": "event_whenthisspriteclicked",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "event_whenstageclicked": {
+      "description": "Клик по сцене",
+      "inputs": {},
+      "fields": {},
+      "example": {
+        "opcode": "event_whenstageclicked",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "event_broadcast": {
+      "description": "Отправить broadcast",
+      "inputs": {
+        "BROADCAST_INPUT": "[1,[11,\"message1\"]]"
+      },
+      "fields": {},
+      "example": {
+        "opcode": "event_broadcast",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "event_whenbroadcastreceived": {
+      "description": "Получить broadcast",
+      "inputs": {},
+      "fields": {
+        "BROADCAST_OPTION": [
+          "message1",
+          null
+        ]
+      },
+      "example": {
+        "opcode": "event_whenbroadcastreceived",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "motion_movesteps": {
+      "description": "Двигаться на шаги",
+      "inputs": {
+        "STEPS": "[1,[4,\"10\"]]"
+      },
+      "fields": {},
+      "example": {
+        "opcode": "motion_movesteps",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "motion_gotoxy": {
+      "description": "Перейти к x/y",
+      "inputs": {
+        "X": "[1,[4,\"0\"]]",
+        "Y": "[1,[4,\"0\"]]"
+      },
+      "fields": {},
+      "example": {
+        "opcode": "motion_gotoxy",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "motion_changexby": {
+      "description": "Изменить x",
+      "inputs": {
+        "DX": "[1,[4,\"10\"]]"
+      },
+      "fields": {},
+      "example": {
+        "opcode": "motion_changexby",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "motion_changeyby": {
+      "description": "Изменить y",
+      "inputs": {
+        "DY": "[1,[4,\"10\"]]"
+      },
+      "fields": {},
+      "example": {
+        "opcode": "motion_changeyby",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "motion_pointindirection": {
+      "description": "Направление",
+      "inputs": {
+        "DIRECTION": "[1,[4,\"90\"]]"
+      },
+      "fields": {},
+      "example": {
+        "opcode": "motion_pointindirection",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "motion_ifonedgebounce": {
+      "description": "Отскок от края",
+      "inputs": {},
+      "fields": {},
+      "example": {
+        "opcode": "motion_ifonedgebounce",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "looks_sayforsecs": {
+      "description": "Сказать текст",
+      "inputs": {
+        "MESSAGE": "[1,[10,\"Привет\"]]",
+        "SECS": "[1,[4,\"2\"]]"
+      },
+      "fields": {},
+      "example": {
+        "opcode": "looks_sayforsecs",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "looks_show": {
+      "description": "Показать",
+      "inputs": {},
+      "fields": {},
+      "example": {
+        "opcode": "looks_show",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "looks_hide": {
+      "description": "Скрыть",
+      "inputs": {},
+      "fields": {},
+      "example": {
+        "opcode": "looks_hide",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "looks_switchcostumeto": {
+      "description": "Сменить костюм",
+      "inputs": {
+        "COSTUME": "[1,[12,\"costume1\",0]]"
+      },
+      "fields": {},
+      "example": {
+        "opcode": "looks_switchcostumeto",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "sound_play": {
+      "description": "Запустить звук",
+      "inputs": {
+        "SOUND_MENU": "[1,[sound_sounds_menu,\"\"]]"
+      },
+      "fields": {},
+      "example": {
+        "opcode": "sound_play",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "control_wait": {
+      "description": "Ждать",
+      "inputs": {
+        "DURATION": "[1,[4,\"1\"]]"
+      },
+      "fields": {},
+      "example": {
+        "opcode": "control_wait",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "control_repeat": {
+      "description": "Повторить",
+      "inputs": {
+        "TIMES": "[1,[4,\"10\"]]",
+        "SUBSTACK": "[2,null]"
+      },
+      "fields": {},
+      "example": {
+        "opcode": "control_repeat",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "control_forever": {
+      "description": "Всегда",
+      "inputs": {
+        "SUBSTACK": "[2,null]"
+      },
+      "fields": {},
+      "example": {
+        "opcode": "control_forever",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "control_if": {
+      "description": "Если",
+      "inputs": {
+        "CONDITION": "[2,null]",
+        "SUBSTACK": "[2,null]"
+      },
+      "fields": {},
+      "example": {
+        "opcode": "control_if",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "control_if_else": {
+      "description": "Если иначе",
+      "inputs": {
+        "CONDITION": "[2,null]",
+        "SUBSTACK": "[2,null]",
+        "SUBSTACK2": "[2,null]"
+      },
+      "fields": {},
+      "example": {
+        "opcode": "control_if_else",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "control_create_clone_of": {
+      "description": "Создать клон",
+      "inputs": {
+        "CLONE_OPTION": "[1,[11,\"_myself_\"]]"
+      },
+      "fields": {},
+      "example": {
+        "opcode": "control_create_clone_of",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "control_delete_this_clone": {
+      "description": "Удалить клон",
+      "inputs": {},
+      "fields": {},
+      "example": {
+        "opcode": "control_delete_this_clone",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "operator_add": {
+      "description": "Сложение",
+      "inputs": {
+        "NUM1": "[1,[4,\"1\"]]",
+        "NUM2": "[1,[4,\"1\"]]"
+      },
+      "fields": {},
+      "example": {
+        "opcode": "operator_add",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "operator_subtract": {
+      "description": "Вычитание",
+      "inputs": {
+        "NUM1": "[1,[4,\"1\"]]",
+        "NUM2": "[1,[4,\"1\"]]"
+      },
+      "fields": {},
+      "example": {
+        "opcode": "operator_subtract",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "operator_multiply": {
+      "description": "Умножение",
+      "inputs": {
+        "NUM1": "[1,[4,\"2\"]]",
+        "NUM2": "[1,[4,\"3\"]]"
+      },
+      "fields": {},
+      "example": {
+        "opcode": "operator_multiply",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "operator_equals": {
+      "description": "Равно",
+      "inputs": {
+        "OPERAND1": "[1,[10,\"a\"]]",
+        "OPERAND2": "[1,[10,\"a\"]]"
+      },
+      "fields": {},
+      "example": {
+        "opcode": "operator_equals",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "operator_lt": {
+      "description": "Меньше",
+      "inputs": {
+        "OPERAND1": "[1,[4,\"1\"]]",
+        "OPERAND2": "[1,[4,\"2\"]]"
+      },
+      "fields": {},
+      "example": {
+        "opcode": "operator_lt",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "operator_and": {
+      "description": "Логическое И",
+      "inputs": {
+        "OPERAND1": "[2,null]",
+        "OPERAND2": "[2,null]"
+      },
+      "fields": {},
+      "example": {
+        "opcode": "operator_and",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "operator_not": {
+      "description": "Логическое НЕ",
+      "inputs": {
+        "OPERAND": "[2,null]"
+      },
+      "fields": {},
+      "example": {
+        "opcode": "operator_not",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "data_setvariableto": {
+      "description": "Установить переменную",
+      "inputs": {
+        "VALUE": "[1,[4,\"0\"]]"
+      },
+      "fields": {
+        "VARIABLE": [
+          "score",
+          null
+        ]
+      },
+      "example": {
+        "opcode": "data_setvariableto",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "data_changevariableby": {
+      "description": "Изменить переменную",
+      "inputs": {
+        "VALUE": "[1,[4,\"1\"]]"
+      },
+      "fields": {
+        "VARIABLE": [
+          "score",
+          null
+        ]
+      },
+      "example": {
+        "opcode": "data_changevariableby",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "data_showvariable": {
+      "description": "Показать переменную",
+      "inputs": {},
+      "fields": {
+        "VARIABLE": [
+          "score",
+          null
+        ]
+      },
+      "example": {
+        "opcode": "data_showvariable",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "sensing_mousex": {
+      "description": "Координата мыши X",
+      "inputs": {},
+      "fields": {},
+      "example": {
+        "opcode": "sensing_mousex",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "sensing_mousey": {
+      "description": "Координата мыши Y",
+      "inputs": {},
+      "fields": {},
+      "example": {
+        "opcode": "sensing_mousey",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "sensing_mousedown": {
+      "description": "Нажата мышь",
+      "inputs": {},
+      "fields": {},
+      "example": {
+        "opcode": "sensing_mousedown",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "sensing_keypressed": {
+      "description": "Нажата клавиша",
+      "inputs": {
+        "KEY_OPTION": "[1,[10,\"space\"]]"
+      },
+      "fields": {},
+      "example": {
+        "opcode": "sensing_keypressed",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "pen_clear": {
+      "description": "Pen: очистить",
+      "inputs": {},
+      "fields": {},
+      "example": {
+        "opcode": "pen_clear",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "pen_stamp": {
+      "description": "Pen: штамп",
+      "inputs": {},
+      "fields": {},
+      "example": {
+        "opcode": "pen_stamp",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "pen_penDown": {
+      "description": "Pen: опустить перо",
+      "inputs": {},
+      "fields": {},
+      "example": {
+        "opcode": "pen_penDown",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    },
+    "pen_penUp": {
+      "description": "Pen: поднять перо",
+      "inputs": {},
+      "fields": {},
+      "example": {
+        "opcode": "pen_penUp",
+        "next": null,
+        "parent": null,
+        "inputs": {},
+        "fields": {},
+        "shadow": false,
+        "topLevel": true,
+        "x": 40,
+        "y": 40
+      }
+    }
+  },
+  "notes": [
+    "IDs переменных должны существовать в project.variables.",
+    "Вложенные блоки должны согласованно ссылаться через inputs и parent.",
+    "Для расширений проверяйте opcode установленной версии расширения."
+  ]
+}

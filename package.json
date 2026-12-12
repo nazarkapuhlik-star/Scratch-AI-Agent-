@@ -1,0 +1,9 @@
+{
+  "name": "vibe-coder-scratch-vm-check",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Optional Scratch VM validation runtime for Vibe Coder",
+  "dependencies": {
+    "scratch-vm": "latest"
+  }
+}
